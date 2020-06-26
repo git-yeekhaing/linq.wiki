@@ -80,14 +80,14 @@ int wordCount = sentence.GetWordCount();
 **Note: We cannot define the GetWordCount() method directly in the string class as we are not the owner of the string class. The string class belongs to System namespace which is own by the .NET framework.**
 
 >public class ExtensionHelper  
-{  
-    public static int GetWordCount(string str)  
-    {  
-        if (!String.IsNullOrEmpty(str))  
-            return str.Split(' ').Length;  
-        return 0;  
-    }  
-}
+ {  
+     public static int GetWordCount(string str)  
+     {  
+         if (!String.IsNullOrEmpty(str))  
+             return str.Split(' ').Length;  
+         return 0;  
+     }  
+ }
 
 
 
