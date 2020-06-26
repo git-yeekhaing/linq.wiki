@@ -17,12 +17,12 @@ Example: Using IEnumerable
  listStudents = listStudents.Take(2);  
 
 SELECT 
-    [Extent1].[ID] AS [ID], 
-    [Extent1].[FirstName] AS [FirstName], 
-    [Extent1].[LastName] AS [LastName], 
-    [Extent1].[Gender] AS [Gender]
-    FROM [dbo].[Student] AS [Extent1]
-    WHERE 'Male' = [Extent1].[Gender]
+    [Extent1].[ID] AS [ID],  
+    [Extent1].[FirstName] AS [FirstName],  
+    [Extent1].[LastName] AS [LastName],  
+    [Extent1].[Gender] AS [Gender]  
+    FROM [dbo].[Student] AS [Extent1]  
+    WHERE 'Male' = [Extent1].[Gender]  
 
 Example: Using IQueryable
 IQueryable<Student> listStudents = dBContext.Students.AsQueryable()  
@@ -30,9 +30,9 @@ IQueryable<Student> listStudents = dBContext.Students.AsQueryable()
 listStudents = listStudents.Take(2);  
 
 SELECT **TOP (2)** 
-    [Extent1].[ID] AS [ID], 
-    [Extent1].[FirstName] AS [FirstName], 
-    [Extent1].[LastName] AS [LastName], 
-    [Extent1].[Gender] AS [Gender]
-    FROM [dbo].[Student] AS [Extent1]
-    WHERE 'Male' = [Extent1].[Gender]
+    [Extent1].[ID] AS [ID],  
+    [Extent1].[FirstName] AS [FirstName],  
+    [Extent1].[LastName] AS [LastName],  
+    [Extent1].[Gender] AS [Gender]  
+    FROM [dbo].[Student] AS [Extent1]  
+    WHERE 'Male' = [Extent1].[Gender]  
