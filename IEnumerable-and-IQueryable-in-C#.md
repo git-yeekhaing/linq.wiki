@@ -102,6 +102,7 @@ In order to make the above GetWordCount() method as an extension method, we need
             return 0;
         }
     }  
+
 So, the point that I need to keep focus is, behind the scene this is how the extension methods are called internally.  
 ![behind the scene](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-how-extension-methods-ex.png)
 
