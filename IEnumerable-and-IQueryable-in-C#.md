@@ -1,4 +1,4 @@
-**What is IEnumerable in C#?**  
+What is IEnumerable in C#?  
 IEnumerable is an interface that is available in System.Collection namespace.
 The IEnumerable interface is a type of iteration design pattern. It means we can iterate on the collection of the type IEnumerable.  
 The most important point that you need to remember is, in C#, all the collection classes (both generic and non-generic) implements the IEnumerable interface.  
