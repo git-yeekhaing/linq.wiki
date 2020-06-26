@@ -11,5 +11,28 @@ The IQueryable is an interface and it is available in System.Linq namespace. The
 
 **Differences between IEnumerable and IQueryable**  
 ![IEnumerable](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-difference-between-ienum.png)  
-![IQueryable](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-difference-between-ienum.png)
 
+Example: Using IEnumerable
+ IEnumerable<Student> listStudents = dBContext.Students.Where(x => x.Gender == "Male");  
+ listStudents = listStudents.Take(2);  
+
+SELECT 
+    [Extent1].[ID] AS [ID], 
+    [Extent1].[FirstName] AS [FirstName], 
+    [Extent1].[LastName] AS [LastName], 
+    [Extent1].[Gender] AS [Gender]
+    FROM [dbo].[Student] AS [Extent1]
+    WHERE 'Male' = [Extent1].[Gender]
+
+Example: Using IQueryable
+IQueryable<Student> listStudents = dBContext.Students.AsQueryable()  
+                                .Where(x => x.Gender == "Male");  
+listStudents = listStudents.Take(2);  
+
+SELECT **TOP (2)** 
+    [Extent1].[ID] AS [ID], 
+    [Extent1].[FirstName] AS [FirstName], 
+    [Extent1].[LastName] AS [LastName], 
+    [Extent1].[Gender] AS [Gender]
+    FROM [dbo].[Student] AS [Extent1]
+    WHERE 'Male' = [Extent1].[Gender]
