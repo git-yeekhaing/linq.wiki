@@ -118,5 +118,9 @@ There are two methods available in projection. They are as follows
 1. Select
 1. SelectMany
 
+**Select Operator:**  
+The LINQ Select operator also allows us to specify what properties we want to retrieve, whether you want to retrieve all the properties or some of the properties that you need to specify in the select operator. The standard LINQ Select Operator also allows us to perform some calculations.  
+
+
 
 
