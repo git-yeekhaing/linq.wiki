@@ -106,7 +106,17 @@ In order to make the above GetWordCount() method as an extension method, we need
 So, the point that I need to keep focus is, behind the scene this is how the extension methods are called internally.  
 ![behind the scene](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-how-extension-methods-ex.png)  
 
-**As all the LINQ extension methods are implemented in the Enumerable class**
+**Note: As all the LINQ extension methods are implemented in the Enumerable class**  
+
+**What are LINQ Operators?**  
+
+The LINQ Operators are nothing but a set of extension methods that are used to write LINQ Query. These LINQ extension methods provide lots of very useful features which we can apply to the data source. Some of the features are filtering the data, sorting the data, grouping the data, etc.  
+
+**What is Projection?**  
+Projection is nothing but the mechanism which is used to select the data from a data source.  
+There are two methods available in projection. They are as follows  
+1. Select
+1. SelectMany
 
 
 
