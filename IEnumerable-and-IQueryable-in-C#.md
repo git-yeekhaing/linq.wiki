@@ -77,7 +77,7 @@ Otherwise, you should go with the normal method of the actual type itself.
  For example, if the string is “Welcome to Dotnet Tutorials”, then it should return the word count as 4. The most important point is, we need to call this method on the String object as shown below.  
 int wordCount = sentence.GetWordCount();  
 
-**Note: We cannot define the GetWordCount() method directly in the string class as we are not the owner of the string class. The string class belongs to System namespace which is own by the .NET framework. **
+**Note: We cannot define the GetWordCount() method directly in the string class as we are not the owner of the string class. The string class belongs to System namespace which is own by the .NET framework.**
 
 
 
