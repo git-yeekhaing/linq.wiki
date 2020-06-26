@@ -25,8 +25,7 @@ SELECT
     WHERE 'Male' = [Extent1].[Gender]  
 
 Example: Using IQueryable
-IQueryable<Student> listStudents = dBContext.Students.AsQueryable()  
-                                .Where(x => x.Gender == "Male");  
+IQueryable<Student> listStudents = dBContext.Students.AsQueryable().Where(x => x.Gender == "Male");  
 listStudents = listStudents.Take(2);  
 
 SELECT **TOP (2)** 
