@@ -57,4 +57,30 @@ Differences between IEnumerable and IQueryable in C#:
 1. The collection of type IQueryable can move only forward, it can’t move backward and between the items.
 1. IQueryable supports deferred execution.
 1. It also supports custom queries using CreateQuery and Executes methods.
-1. IQueryable supports lazy loading and hence it is suitable for paging like scenarios.
+1. IQueryable supports lazy loading and hence it is suitable for paging like scenarios.  
+
+**What are Extension Methods?**    
+we can say that the Extension methods can be used as an approach of extending the functionality of a class by adding new methods in the future if the source code of the class is not available or if we don’t have any permission in making changes to the class.
+
+The most important point that you need to keep in mind is, **extension methods are the special kind of static methods of a static class**, but they are going to be called as if they were instance methods on the extended type.  
+
+When to use Extension Methods in C#?  
+You need to use an extension method if any of the following conditions are true:  
+1. You need a method on an existing type and you are not the owner of the source code of that type.
+1. You need a method on an existing type, you do own the source code of that type but that type is an interface.
+1. You need a method on an existing type, you do own the source code and that type is not an interface but adding the method creates undesired coupling.  
+Otherwise, you should go with the normal method of the actual type itself.  
+
+**How to implement extension methods in C#?**  
+
+ Our requirement is, we want to add a method in the built-in string class, let’s call this method as GetWordCount() which will count the word present in a string separated by a space.  
+ For example, if the string is “Welcome to Dotnet Tutorials”, then it should return the word count as 4. The most important point is, we need to call this method on the String object as shown below.  
+int wordCount = sentence.GetWordCount();  
+
+**Note: We cannot define the GetWordCount() method directly in the string class as we are not the owner of the string class. The string class belongs to System namespace which is own by the .NET framework. **
+
+
+
+
+
+
