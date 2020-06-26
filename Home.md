@@ -28,4 +28,21 @@ The disadvantages of using LINQ are as follows:
 1. Using LINQ it’s very difficult to write complex queries like SQL.
 2. LINQ doesn’t take the full advantage of SQL features like cached execution plan for the stored procedure.
 3. We will get the worst performance if we don’t write the queries properly.
-4. If we do some changes to our queries, then we need to recompile the application and need to redeploy the dll to the server.
+4. If we do some changes to our queries, then we need to recompile the application and need to redeploy the dll to the server.  
+**In order to write a LINQ query, we need the following three things**  
+1. Data Source (in-memory objects, SQL, XML)
+2. Query
+3. Execution of the query  
+**Each query is a combination of three things. They are as follows:**  
+1. Initialization (to work with a particular data source)
+2. Condition (where, filter, sorting condition)
+3. Selection (single selection, group selection or joining)  
+
+**We can write the LINQ query in three different ways. They are as follows**  
+1. Query Syntax
+2. Method Syntax
+3. Mixed Syntax (Query + Method)  
+![Linq Query Syntax](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-linq-query-syntax-png.png)  
+![Linq Method Syntax](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-linq-method-syntax-png.png)  
+![Linq Mixed Syntax](https://dotnettutorials.net/wp-content/uploads/2019/04/c-users-pranaya-pictures-linq-mixed-syntax-png-300x171.png)  
+
