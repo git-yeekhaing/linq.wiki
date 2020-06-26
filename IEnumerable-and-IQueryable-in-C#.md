@@ -79,16 +79,28 @@ int wordCount = sentence.GetWordCount();
 
 **Note: We cannot define the GetWordCount() method directly in the string class as we are not the owner of the string class. The string class belongs to System namespace which is own by the .NET framework.**
 
->public class ExtensionHelper  
- {  
-     public static int GetWordCount(string str)  
-     {  
-         if (!String.IsNullOrEmpty(str))  
-             return str.Split(' ').Length;  
-         return 0;  
-     }  
- }
+>public class ExtensionHelper
+{
+    public static int GetWordCount(string str)
+    {
+        if (!String.IsNullOrEmpty(str))
+            return str.Split(' ').Length;
+        return 0;
+    }
+}  
 
+In order to make the above GetWordCount() method as an extension method, we need to make two changes which are as follows.  
 
+1. First, we need to make the ExtensionHelper class as a static class.
+1. Second, the type the method extends (i.e. string) should be passed as the first parameter preceding with the “this” keyword to the GetWordCount() method.  
+> public static class ExtensionHelper
+    {
+        public static int GetWordCount(this string str)
+        {
+            if (!String.IsNullOrEmpty(str))
+                return str.Split(' ').Length;
+            return 0;
+        }
+    }
 
 
