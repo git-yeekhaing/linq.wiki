@@ -23,16 +23,19 @@ Advantages of using LINQ?
 3. It provides Compile time error checking as well as intelligence support in Visual Studio. This powerful feature helps us to avoid run-time errors.
 4. LINQ provides a lot of inbuilt methods that we can use to perform different operations such as filtering, ordering, grouping, etc. which makes our work easy.
 5. Its query can be reused.  
+
 **Disadvantages of using LINQ?**   
 The disadvantages of using LINQ are as follows:  
 1. Using LINQ it’s very difficult to write complex queries like SQL.
 2. LINQ doesn’t take the full advantage of SQL features like cached execution plan for the stored procedure.
 3. We will get the worst performance if we don’t write the queries properly.
 4. If we do some changes to our queries, then we need to recompile the application and need to redeploy the dll to the server.  
+
 **In order to write a LINQ query, we need the following three things**  
 1. Data Source (in-memory objects, SQL, XML)
 2. Query
 3. Execution of the query  
+
 **Each query is a combination of three things. They are as follows:**  
 1. Initialization (to work with a particular data source)
 2. Condition (where, filter, sorting condition)
