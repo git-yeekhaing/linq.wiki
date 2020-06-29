@@ -130,4 +130,19 @@ _Example2:_ Select all the Employee IDs only using both method and query syntax.
 **Note:** In the Query Syntax, the data type of the basicPropQuery is List<int>, this is because of the ToList() method that we applied on the query syntax. And because of this ToList() method, the query is executed at that point only.  
 But in the case of Method syntax, we have not applied the ToList() method and this is the reason why the data type of the basicPropMethod variable is of IEnumerable<int> type. And more importantly, at that point, the query is just generated but not executed. When we use the basicPropMethod within the foreach loop, then at that time the query is executed.
 
-**_Example3:_**  Our requirement is to select only the Employee First Name, Last Name, and Salary properties. We don’t require to select the ID property.
+**_Example3:_**  Our requirement is to select only the Employee First Name, Last Name, and Salary properties. We don’t require to select the ID property.  
+![Example3](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-select-complex-object-sy-768x426.png)  
+
+**How to Select Data to another class using LINQ Projection Operator?**  
+![Example4](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-selecting-data-to-other-768x366.png)  
+
+**How to Select Data to Anonymous Type using LINQ Select Operator?**  
+![Example5](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-project-to-anonymous-typ-768x448.png)  
+
+**How to perform calculations on data selected using the LINQ Select Operator?**  
+![Example6](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-operations-with-linq-sel-768x373.png)  
+
+**How to select data with index value?**  
+![Example7](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-using-index-in-linq-quer-1024x427.png)  
+
+
