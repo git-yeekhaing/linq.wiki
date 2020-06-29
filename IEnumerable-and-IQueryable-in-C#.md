@@ -93,9 +93,9 @@ In order to make the above GetWordCount() method as an extension method, we need
 
 1. First, we need to make the ExtensionHelper class as a static class.
 1. Second, the type the method extends (i.e. string) should be passed as the first parameter preceding with the “this” keyword to the GetWordCount() method.  
-> public **static **class ExtensionHelper
+> public **static ** class ExtensionHelper
     {
-        public static int GetWordCount(**this **string str)
+        public static int GetWordCount(**this ** string str)
         {
             if (!String.IsNullOrEmpty(str))
                 return str.Split(' ').Length;
