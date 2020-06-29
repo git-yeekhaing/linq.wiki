@@ -121,6 +121,7 @@ There are two methods available in projection. They are as follows
 **Select Operator:**  
 The LINQ Select operator also allows us to specify what properties we want to retrieve, whether you want to retrieve all the properties or some of the properties that you need to specify in the select operator. The standard LINQ Select Operator also allows us to perform some calculations.  
 
-
+_Example1:_  
+![Example1](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-query-and-method-syntax--768x522.png)
 
 
