@@ -121,7 +121,13 @@ There are two methods available in projection. They are as follows
 **Select Operator:**  
 The LINQ Select operator also allows us to specify what properties we want to retrieve, whether you want to retrieve all the properties or some of the properties that you need to specify in the select operator. The standard LINQ Select Operator also allows us to perform some calculations.  
 
-_Example1:_  
-![Example1](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-query-and-method-syntax--768x522.png)
+_Example1:_ Select all the data from the data source using both Method and Query Syntax.  
+![Example1](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-query-and-method-syntax--768x522.png)  
 
+_Example2:_ Select all the Employee IDs only using both method and query syntax.  
+![Example2](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-basic-property-syntax-pn-768x247.png)  
 
+**Note:** In the Query Syntax, the data type of the basicPropQuery is List<int>, this is because of the ToList() method that we applied on the query syntax. And because of this ToList() method, the query is executed at that point only.  
+But in the case of Method syntax, we have not applied the ToList() method and this is the reason why the data type of the basicPropMethod variable is of IEnumerable<int> type. And more importantly, at that point, the query is just generated but not executed. When we use the basicPropMethod within the foreach loop, then at that time the query is executed.
+
+**_Example3:_**  Our requirement is to select only the Employee First Name, Last Name, and Salary properties. We don’t require to select the ID property.
