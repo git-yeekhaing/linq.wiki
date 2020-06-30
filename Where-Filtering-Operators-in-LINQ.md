@@ -19,7 +19,7 @@ In the second overloaded version of the “where” extension method, the int pa
     Func<TSource, int, bool> predicate);  
 
 **Exercises**  
-using System.Collections.Generic;  
+using System.Collections.Generic;
 namespace LINQDemo
 {
     public class Employee
