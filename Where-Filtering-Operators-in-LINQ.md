@@ -20,10 +20,10 @@ In the second overloaded version of the “where” extension method, the int pa
 
 **Exercises**  
 using System.Collections.Generic;  
-namespace LINQDemo  
-{  
-    public class Employee  
-    {  
+namespace LINQDemo
+{
+    public class Employee
+    {
         public int ID { get; set; }
         public string Name { get; set; }
         public string Gender { get; set; }
