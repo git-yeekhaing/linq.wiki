@@ -62,5 +62,7 @@ We need to fetch the following information to an anonymous type.
 
 1. Name as it is
 1. Gender as it is
-1. MonthlySalary = Salary / 12
+1. MonthlySalary = Salary / 12  
 
+**Que4:**  
+Here we need to fetch all the employees whose Gender is Male and Salary is greater than 500000 along with their index position to an anonymous type.
