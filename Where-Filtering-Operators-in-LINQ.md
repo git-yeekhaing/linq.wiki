@@ -14,6 +14,7 @@ The lambda expression that we passed to the where extension method in the above 
 
 In the second overloaded version of the “where” extension method, the int parameter of the predicate function represents the index position of the source element.  
 
->public static IEnumerable<TSource> Where<TSource>(
-    this IEnumerable<TSource> source,
+public static IEnumerable<TSource> Where<TSource>(  
+    this IEnumerable<TSource> source,  
     Func<TSource, int, bool> predicate);
+ 
