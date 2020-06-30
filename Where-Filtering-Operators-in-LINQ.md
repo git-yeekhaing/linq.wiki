@@ -19,16 +19,16 @@ In the second overloaded version of the “where” extension method, the int pa
     Func<TSource, int, bool> predicate);  
 
 **Exercises**  
-using System.Collections.Generic;
-namespace LINQDemo
-{
-    public class Employee
-    {
-        public int ID { get; set; }
-        public string Name { get; set; }
-        public string Gender { get; set; }
-        public int Salary { get; set; }
-        public List<string> Technology { get; set; }
+using System.Collections.Generic;  
+namespace LINQDemo  
+{  
+    public class Employee  
+    {  
+        public int ID { get; set; }  
+        public string Name { get; set; }  
+        public string Gender { get; set; }  
+        public int Salary { get; set; }  
+        public List<string> Technology { get; set; }  
 
         public static List<Employee> GetEmployees()
         {
