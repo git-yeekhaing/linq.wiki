@@ -55,7 +55,7 @@ namespace LINQDemo
 **Que1:**  
 We need to fetch all the employees whose salary is greater than 50000.  
 **Que2:**  
-We need to fetch all the employee whose gender is Male and Salary is greater than 500000.
+We need to fetch all the employee whose gender is Male and Salary is greater than 500000.  
 **Que3:**  
 All the employees whose salary is greater than or equal to 50000 and technology should not be null.  
 We need to fetch the following information to an anonymous type.  
