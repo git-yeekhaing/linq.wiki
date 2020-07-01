@@ -11,4 +11,5 @@ OfType Operator Using Method syntax in C#.NET:
 ![result](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-oftype-operator-in-c-pn-768x298.png)  
 
 1. **OfType Operator Using Query Syntax in C#.NET:**  
+ “is” operator is available which we can use to filter data based on a type from a data source.  
 1. **OfType and is Operator with a condition in C#.NET:**  
