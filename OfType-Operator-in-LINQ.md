@@ -7,4 +7,8 @@ Let say, we have a collection of type object. As we know the object class is the
 ![example collection](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-collection-to-store-any-768x123.png)  
 
 Now our requirement is to fetch all the integer values from the collection by ignoring the string values. We can achieve this very easily by using the OfType operator in C# like below.  
-![result](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-oftype-operator-in-c-pn-768x298.png)
+OfType Operator Using Method syntax in C#.NET:  
+![result](https://dotnettutorials.net/wp-content/uploads/2019/05/c-users-pranaya-pictures-oftype-operator-in-c-pn-768x298.png)  
+
+**OfType Operator Using Query Syntax in C#.NET:**  
+**OfType and is Operator with a condition in C#.NET:**  
