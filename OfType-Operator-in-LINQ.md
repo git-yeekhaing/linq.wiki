@@ -12,4 +12,8 @@ OfType Operator Using Method syntax in C#.NET:
 
 1. **OfType Operator Using Query Syntax in C#.NET:**  
  “is” operator is available which we can use to filter data based on a type from a data source.  
+Que:  to fetch only the string values.  
 1. **OfType and is Operator with a condition in C#.NET:**  
+Que: we want to retrieve all the names whose length is greater than 3 and all the integer number which is greater than 30.  
+
+
